@@ -12,10 +12,10 @@ Yan Sidoryk
 koko
 loool
 pook
+</pre>
 <img
 src="https://www.petmd.com/sites/default/files/what-does-it-mean-when-cat-wags-tail.jpg"
 width=200>
-</pre>
 </img>
 <h1>
 eeeeeeepam
