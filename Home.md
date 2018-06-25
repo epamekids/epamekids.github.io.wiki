@@ -18,7 +18,27 @@ I can:
   3.SLEEP
 .     
 I have not worked anywhere :(
+.
+My certificate:
 </pre>
+<table>
+  <tr>
+    <td>English</td>
+    <td>9</td>
+  </tr>
+  <tr>
+    <td>Maths</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>Computer science</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>Physics</td>
+    <td>10</td>
+  </tr>
+</table>
 <h1>
 eeeeeeepam
 </h1>
