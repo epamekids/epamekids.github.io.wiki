@@ -11,8 +11,7 @@ Yan Sidoryk
 <pre>
 <img
 src="https://nn.by/photos/z_2017_07/0707_hdz_laher_navuka_05-u2zur.jpg"
-width=200>
-</img>
+width=200></img>
 I can:
   1.Swim
   2.Make this page
