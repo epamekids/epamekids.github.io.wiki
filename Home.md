@@ -21,7 +21,7 @@ I have not worked anywhere :(
 .
 My certificate:
 </pre>
-<table>
+<table border=5>
   <tr>
     <td>English</td>
     <td>9</td>
