@@ -8,6 +8,9 @@ Yan Sidoryk
 </head>
 	
 <body>
+<h1>
+Hi! My name is Yan Sidoryk! :)
+</h1>
 <pre>
 <img
 src="https://nn.by/photos/z_2017_07/0707_hdz_laher_navuka_05-u2zur.jpg"
@@ -21,7 +24,7 @@ I have not worked anywhere :(
 .
 My certificate:
 </pre>
-<table border=5 width=100>
+<table>
   <tr>
     <td>English</td>
     <td>9</td>
@@ -39,10 +42,7 @@ My certificate:
     <td>10</td>
   </tr>
 </table>
-<h1>
-eeeeeeepam
-</h1>
 </body>
-	
+                               	
 </html>
 
