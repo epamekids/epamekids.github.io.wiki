@@ -8,8 +8,11 @@ Yan Sidoryk
 </head>
 	
 <body>
+<img
+src="https://www.petmd.com/sites/default/files/what-does-it-mean-when-cat-wags-tail.jpg"
+width 200>
 <h1>
-emcdmcjsnuwjc
+eeeeeeepam
 </h1>
 </body>
 	
