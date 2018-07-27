@@ -12,37 +12,8 @@
 </h1>
 <img
 src="http://vgr.by/images/stories/2017/2/visa_free_bel.jpg"
-width=200></img>
-<ul>
-<li>I can:<ol type="1">
-     <li>Swim</li>
-     <li>Make this page</li>
-     <li>SLEEP</li>
-</ol></li>
-<li>    
-I have not worked anywhere :(
-</li><li>
-My certificate:
-</li>
-</ul>
-<table>
-  <tr>
-    <td>English</td>
-    <td>9</td>
-  </tr>
-  <tr>
-    <td>Maths</td>
-    <td>10</td>
-  </tr>
-  <tr>
-    <td>Computer science</td>
-    <td>10</td>
-  </tr>
-  <tr>
-    <td>Physics</td>
-    <td>10</td>
-  </tr>
-</table>
+width=500></img>
+<p><b>Александр Лукашенко 9 января подписал указ № 8 «Об установлении безвизового порядка въезда и выезда иностранных граждан». Документом устанавливается безвизовый порядок въезда в Беларусь на срок не более 5 суток при въезде через пункт пропуска «Национальный аэропорт Минск» для граждан 80 государств. Об этом сообщает пресс-служба президента Беларуси.</b></p>
 </body>
                                	
 </html>
