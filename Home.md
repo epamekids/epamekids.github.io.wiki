@@ -34,11 +34,11 @@ width=500>
 
 <img
 src="https://pbs.twimg.com/media/C1vAUbhXAAA9uPg.jpg"
-width=450>
+width=225>
 </img>
 <img
 src="https://pbs.twimg.com/media/C1vAiKrWgAERgKo.jpg"
-width=450>
+width=225>
 </img>
 
 <p><a href="https://news.tut.by/society/526859.html">Читать полностью</a></p>
