@@ -1,9 +1,8 @@
-<!DOCTYPE> 
 <html>
 	
 <head>
 <title>
-Yan Sidoryk
+Беларусь установила безвизовый режим для граждан 80 государств
 </title>
 </head>
 	
