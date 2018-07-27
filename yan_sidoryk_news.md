@@ -32,16 +32,21 @@ width=500>
 В первую очередь это благоприятные в миграционном плане страны, стратегические партнеры Беларуси и государства, в одностороннем порядке установившие безвизовый режим в отношении белорусских граждан. Новые правила охватывают также такую категорию, как неграждане Латвии и лица без гражданства Эстонии.
 </p>
 
+<a href="https://twitter.com/BelarusMID/status/818459592116043778/photo/1?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E818459592116043778&ref_url=https%3A%2F%2Fnews.tut.by%2Fsociety%2F526859.html">
 <img
 src="https://pbs.twimg.com/media/C1vAUbhXAAA9uPg.jpg"
 width=225>
 </img>
-<a href="https://news.tut.by/society/526859.html"><img
+</a>
+
+<a href="https://twitter.com/BelarusMID/status/818459592116043778/photo/1?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E818459592116043778&ref_url=https%3A%2F%2Fnews.tut.by%2Fsociety%2F526859.html">
+<img
 src="https://pbs.twimg.com/media/C1vAiKrWgAERgKo.jpg"
 width=225>
-</img></a>
+</img>
+</a>
 
-<p><a href="https://news.tut.by/society/526859.html">Читать полностью</a></p>
+<p><a href="https://news.tut.by/society/526859.html">Читать полностью на новости тут бай</a></p>
 
 </body>
                                	
