@@ -36,10 +36,10 @@ width=500>
 src="https://pbs.twimg.com/media/C1vAUbhXAAA9uPg.jpg"
 width=225>
 </img>
-<img
+<a href="https://news.tut.by/society/526859.html"><img
 src="https://pbs.twimg.com/media/C1vAiKrWgAERgKo.jpg"
 width=225>
-</img>
+</img></a>
 
 <p><a href="https://news.tut.by/society/526859.html">Читать полностью</a></p>
 
