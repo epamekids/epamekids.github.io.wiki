@@ -8,10 +8,10 @@
 	
 <body>
 <h1>
-Hi! My name is Yan Sidoryk! :)
+Беларусь установила безвизовый режим для граждан 80 государст
 </h1>
 <img
-src="https://nn.by/photos/z_2017_07/0707_hdz_laher_navuka_05-u2zur.jpg"
+src="http://vgr.by/images/stories/2017/2/visa_free_bel.jpg"
 width=200></img>
 <ul>
 <li>I can:<ol type="1">
